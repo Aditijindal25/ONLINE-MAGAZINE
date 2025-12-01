@@ -1,0 +1,138 @@
+<!-- Simple Online Magazine Website -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Magazine</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+        }
+        header {
+            background: #222;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #444;
+        }
+        nav a {
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background: #666;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px 0;
+        }
+        .articles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .subscribe {
+            background: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        input[type="email"] {
+            padding: 10px;
+            width: 70%;
+            margin: 10px 0;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+        button {
+            padding: 10px 20px;
+            background: #222;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #000;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #222;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Digital Times Magazine</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Tech</a>
+    <a href="#">Lifestyle</a>
+    <a href="#">Travel</a>
+    <a href="#">Sports</a>
+</nav>
+
+<div class="container">
+    <h2>Featured Articles</h2>
+    <div class="articles">
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=1" alt="Article Image">
+            <h3>Breaking Tech Innovations</h3>
+            <p>Discover the future of AI, gadgets, and more.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=2" alt="Article Image">
+            <h3>Healthy Living Tips</h3>
+            <p>Simple lifestyle improvements for better well-being.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=3" alt="Article Image">
+            <h3>Top Travel Destinations</h3>
+            <p>Explore beautiful and budget-friendly locations.</p>
+        </div>
+    </div>
+
+    <div class="subscribe">
+        <h2>Subscribe to our Magazine</h2>
+        <p>Get the latest articles directly in your inbox.</p>
+        <input type="email" placeholder="Enter your email">
+        <br>
+        <button>Subscribe</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Digital Times Magazine</p>
+</footer>
+
+</body>
+</html>
